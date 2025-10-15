@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homenagem à Professora Regina</title>
+    <style>
+        /* Estilos Gerais e do Corpo (Mobile-First) */
+        body, html {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            height: 100%;
+            background-color: #fdfaf6; /* Fundo quente e acolhedor */
+            font-family: 'Georgia', serif;
+            overflow-x: hidden; /* Evita barra de rolagem horizontal */
+        }
+
+        /* Container da Imagem de Perfil */
+        .profile-image-container {
+            display: flex;
+            justify-content: center;
+            padding: 20px 0 10px 0; /* Espaçamento superior e inferior */
+        }
+
+        /* Imagem de Perfil da Professora Regina */
+        .profile-image {
+            width: 150px; /* Tamanho para mobile */
+            height: 150px;
+            border-radius: 50%; /* Formato arredondado */
+            object-fit: cover; /* Garante que a imagem cubra o espaço sem distorcer */
+            border: 6px solid #ffffff;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+            transition: transform 0.3s ease;
+        }
+
+        .profile-image:hover {
+            transform: scale(1.05);
+        }
+
+        /* Cabeçalho da Homenagem (Mobile-First) */
+        .tribute-header {
+            text-align: center;
+            padding: 20px 20px;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            border-bottom: 3px solid #e0e0e0;
+        }
+
+        .tribute-header h1 {
+            font-size: 2em; /* Tamanho de fonte menor para mobile */
+            color: #333;
+            margin: 0;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+        }
+
+        .tribute-header p {
+            font-size: 1em; /* Tamanho de fonte menor para mobile */
+            color: #555;
+            margin-top: 10px;
+        }
+
+        /* Galeria de Cartões (Mobile-First) */
+        .cards-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); /* Colunas menores para mobile */
+            gap: 20px;
+            padding: 20px; /* Menos padding para mobile */
+            max-width: 1600px;
+            margin: 0 auto;
+        }
+
+        /* Estilo de Cada Cartão */
+        .tribute-card {
+            width: 100%;
+            height: auto;
+            border-radius: 15px;
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            cursor: pointer;
+            background-color: #fff;
+        }
+
+        /* Efeito de Hover nos Cartões */
+        .tribute-card:hover {
+            transform: scale(1.05);
+            box-shadow: 0 12px 24px rgba(0, 0, 0, 0.2);
+        }
+
+        /* Canvas para a Chuva de Confetes */
+        #confetti-canvas {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none; /* Para não bloquear cliques na página */
+            z-index: 9999;
+        }
+
+        /* --- MEDIA QUERY PARA TELAS MAIORES (TABLETS E DESKTOPS) --- */
+        @media (min-width: 768px) {
+            .profile-image {
+                width: 200px; /* Tamanho maior para desktops */
+                height: 200px;
+            }
+
+            .tribute-header h1 {
+                font-size: 3em; /* Tamanho de fonte original para desktops */
+            }
+
+            .tribute-header p {
+                font-size: 1.2em; /* Tamanho de fonte original para desktops */
+            }
+
+            .cards-gallery {
+                grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); /* Tamanho original das colunas */
+                gap: 25px;
+                padding: 40px; /* Padding original para desktops */
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Imagem de Perfil da Professora Regina -->
+    <div class="profile-image-container">
+        <img src="https://escolai.nekoweb.org/cardsregina/regina.jpeg" alt="Foto da Professora Regina" class="profile-image">
+    </div>
+
+    <!-- Cabeçalho da Homenagem -->
+    <header class="tribute-header">
+        <h1>Uma Homenagem Especial</h1>
+        <p>Para a Professora Regina, com todo o nosso carinho e gratidão.</p>
+    </header>
+
+    <!-- Galeria com Todos os Cartões -->
+    <main class="cards-gallery">
+        <img src="https://escolai.nekoweb.org/cardsregina/Captura%20de%20tela%20de%202025-10-15%2009-46-12.png" alt="Cartão para Profª Regina" class="tribute-card">
+        <img src="https://escolai.nekoweb.org/cardsregina/Captura%20de%20tela%20de%202025-10-15%2009-49-17.png" alt="Cartão para Profª Regina" class="tribute-card">
+        <img src="https://escolai.nekoweb.org/cardsregina/Captura%20de%20tela%20de%202025-10-15%2009-50-06.png" alt="Cartão para Profª Regina" class="tribute-card">
+        <img src="https://escolai.nekoweb.org/cardsregina/Captura%20de%20tela%20de%202025-10-15%2009-50-24.png" alt="Cartão para Profª Regina" class="tribute-card">
+        <img src="https://escolai.nekoweb.org/cardsregina/Captura%20de%20tela%20de%202025-10-15%2009-50-39.png" alt="Cartão para Profª Regina" class="tribute-card">
+        <img src="https://escolai.nekoweb.org/cardsregina/Captura%20de%20tela%20de%202025-10-15%2009-50-52.png" alt="Cartão para Profª Regina" class="tribute-card">
+        <img src="https://escolai.nekoweb.org/cardsregina/Captura%20de%20tela%20de%202025-10-15%2009-51-03.png" alt="Cartão para Profª Regina" class="tribute-card">
+        <img src="https://escolai.nekoweb.org/cardsregina/Captura%20de%20tela%20de%202025-10-15%2009-51-25.png" alt="Cartão para Profª Regina" class="tribute-card">
+        <img src="https://escolai.nekoweb.org/cardsregina/Captura%20de%20tela%20de%202025-10-15%2009-51-37.png" alt="Cartão para Profª Regina" class="tribute-card">
+        <img src="https://escolai.nekoweb.org/cardsregina/Captura%20de%20tela%20de%202025-10-15%2009-52-40.png" alt="Cartão para Profª Regina" class="tribute-card">
+        <img src="https://escolai.nekoweb.org/cardsregina/Captura%20de%20tela%20de%202025-10-15%2009-52-49.png" alt="Cartão para Profª Regina" class="tribute-card">
+        <img src="https://escolai.nekoweb.org/cardsregina/Captura%20de%20tela%20de%202025-10-15%2009-53-04.png" alt="Cartão para Profª Regina" class="tribute-card">
+        <img src="https://escolai.nekoweb.org/cardsregina/Captura%20de%20tela%20de%202025-10-15%2009-53-17.png" alt="Cartão para Profª Regina" class="tribute-card">
+        <img src="https://escolai.nekoweb.org/cardsregina/Captura%20de%20tela%20de%202025-10-15%2009-53-35.png" alt="Cartão para Profª Regina" class="tribute-card">
+        <img src="https://escolai.nekoweb.org/cardsregina/Captura%20de%20tela%20de%202025-10-15%2009-53-50.png" alt="Cartão para Profª Regina" class="tribute-card">
+        <img src="https://escolai.nekoweb.org/cardsregina/Captura%20de%20tela%20de%202025-10-15%2009-54-09.png" alt="Cartão para Profª Regina" class="tribute-card">
+        <img src="https://escolai.nekoweb.org/cardsregina/Captura%20de%20tela%20de%202025-10-15%2009-54-17.png" alt="Cartão para Profª Regina" class="tribute-card">
+        <img src="https://escolai.nekoweb.org/cardsregina/Captura%20de%20tela%20de%202025-10-15%2009-56-02.png" alt="Cartão para Profª Regina" class="tribute-card">
+        <img src="https://escolai.nekoweb.org/cardsregina/Captura%20de%20tela%20de%202025-10-15%2009-56-11.png" alt="Cartão para Profª Regina" class="tribute-card">
+        <img src="https://escolai.nekoweb.org/cardsregina/Captura%20de%20tela%20de%202025-10-15%2009-56-24.png" alt="Cartão para Profª Regina" class="tribute-card">
+        <img src="https://escolai.nekoweb.org/cardsregina/Captura%20de%20tela%20de%202025-10-15%2009-57-07.png" alt="Cartão para Profª Regina" class="tribute-card">
+        <img src="https://escolai.nekoweb.org/cardsregina/Captura%20de%20tela%20de%202025-10-15%2009-57-19.png" alt="Cartão para Profª Regina" class="tribute-card">
+        <img src="https://escolai.nekoweb.org/cardsregina/Captura%20de%20tela%20de%202025-10-15%2009-57-26.png" alt="Cartão para Profª Regina" class="tribute-card">
+        <img src="https://escolai.nekoweb.org/cardsregina/Captura%20de%20tela%20de%202025-10-15%2009-58-05.png" alt="Cartão para Profª Regina" class="tribute-card">
+        <img src="https://escolai.nekoweb.org/cardsregina/Captura%20de%20tela%20de%202025-10-15%2009-58-15.png" alt="Cartão para Profª Regina" class="tribute-card">
+        <img src="https://escolai.nekoweb.org/cardsregina/Captura%20de%20tela%20de%202025-10-15%2009-58-34.png" alt="Cartão para Profª Regina" class="tribute-card">
+        <img src="https://escolai.nekoweb.org/escolai.nekoweb.org/cardsregina/proximo.png" alt="Cartão para Profª Regina" class="tribute-card">
+        <img src="https://escolai.nekoweb.org/cardsregina/Captura%20de%20tela%20de%202025-10-15%2009-59-20.png" alt="Cartão para Profª Regina" class="tribute-card">
+        <img src="https://escolai.nekoweb.org/cardsregina/Captura%20de%20tela%20de%202025-10-15%2009-59-31.png" alt="Cartão para Profª Regina" class="tribute-card">
+        <img src="https://escolai.nekoweb.org/cardsregina/Captura%20de%20tela%20de%202025-10-15%2009-59-43.png" alt="Cartão para Profª Regina" class="tribute-card">
+        <img src="https://escolai.nekoweb.org/cardsregina/Captura%20de%20tela%20de%202025-10-15%2009-59-56.png" alt="Cartão para Profª Regina" class="tribute-card">
+        <img src="https://escolai.nekoweb.org/cardsregina/Captura%20de%20tela%20de%202025-10-15%2010-00-14.png" alt="Cartão para Profª Regina" class="tribute-card">
+        <img src="https://escolai.nekoweb.org/cardsregina/Captura%20de%20tela%20de%202025-10-15%2010-00-21.png" alt="Cartão para Profª Regina" class="tribute-card">
+        <img src="https://escolai.nekoweb.org/cardsregina/Captura%20de%20tela%20de%202025-10-15%2010-00-39.png" alt="Cartão para Profª Regina" class="tribute-card">
+        <img src="https://escolai.nekoweb.org/cardsregina/Captura%20de%20tela%20de%202025-10-15%2010-00-49.png" alt="Cartão para Profª Regina" class="tribute-card">
+    </main>
+
+    <!-- Canvas onde os confetes serão desenhados -->
+    <canvas id="confetti-canvas"></canvas>
+
+    <script>
+        // --- SCRIPT DA CHUVA DE CONFETES (INALTERADO) ---
+        const canvas = document.getElementById('confetti-canvas');
+        const ctx = canvas.getContext('2d');
+        const confettiCount = 150; // Número de confetes
+        const confettiPieces = [];
+        const colors = ['#f44336', '#e91e63', '#9c27b0', '#673ab7', '#3f51b5', '#2196f3', '#03a9f4', '#00bcd4', '#009688', '#4caf50', '#8bc34a', '#cddc39', '#ffeb3b', '#ffc107', '#ff9800', '#ff5722'];
+
+        // Configura o tamanho do canvas para cobrir a tela inteira
+        function resizeCanvas() {
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+        }
+        resizeCanvas();
+        window.addEventListener('resize', resizeCanvas);
+
+        // Classe para representar um pedaço de confete
+        class Confetti {
+            constructor() {
+                this.x = Math.random() * canvas.width;
+                this.y = Math.random() * canvas.height - canvas.height;
+                this.w = Math.random() * 10 + 5;
+                this.h = Math.random() * 5 + 3;
+                this.color = colors[Math.floor(Math.random() * colors.length)];
+                this.speed = Math.random() * 2 + 1;
+                this.velY = this.speed;
+                this.velX = Math.random() * 2 - 1; // Velocidade horizontal para balanço
+                this.angle = Math.random() * 360;
+                this.angleVel = Math.random() * 0.2 - 0.1; // Velocidade de rotação
+            }
+
+            update() {
+                this.y += this.velY;
+                this.x += this.velX;
+                this.angle += this.angleVel;
+
+                // Reseta o confete quando ele sai da tela
+                if (this.y > canvas.height) {
+                    this.y = -this.h;
+                    this.x = Math.random() * canvas.width;
+                }
+                if (this.x > canvas.width) {
+                    this.x = 0;
+                } else if (this.x < 0) {
+                    this.x = canvas.width;
+                }
+            }
+
+            draw() {
+                ctx.save();
+                ctx.translate(this.x, this.y);
+                ctx.rotate(this.angle * Math.PI / 180);
+                ctx.fillStyle = this.color;
+                ctx.fillRect(-this.w / 2, -this.h / 2, this.w, this.h);
+                ctx.restore();
+            }
+        }
+
+        // Cria os pedaços de confete
+        for (let i = 0; i < confettiCount; i++) {
+            confettiPieces.push(new Confetti());
+        }
+
+        // Função de animação
+        function animate() {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            confettiPieces.forEach(piece => {
+                piece.update();
+                piece.draw();
+            });
+            requestAnimationFrame(animate);
+        }
+
+        // Inicia a animação
+        animate();
+    </script>
+
+</body>
+</html>
